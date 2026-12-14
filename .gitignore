@@ -1,0 +1,16 @@
+build/
+debug/
+release/
+.vs/
+x64/
+*.user
+*.o
+moc_*
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.tlog
+*.idb
+*.pch
+*.res
